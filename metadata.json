@@ -1,0 +1,6 @@
+{
+  "name": "AgroFlux",
+  "description": "Plateforme B2B intelligente de gestion des stocks périssables, tarification dynamique et redistribution anti-gaspillage agroalimentaire en Afrique de l'Ouest.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
